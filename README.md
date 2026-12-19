@@ -6,7 +6,7 @@ Writing code, breaking things, and learning something new every day.
 - 💬 Ask me about Node.js
 - 🎯 This year's goal: ship something every month
 - 📚 Currently reading whatever the docs link to
-- 🌍 Based in Singapore
+- 🌍 Based in Indonesia
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
